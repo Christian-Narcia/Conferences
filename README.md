@@ -55,6 +55,6 @@
 | ⭐ Top NLP | ACL, EMNLP — Premier venues for natural language processing |
 | 🔷 Top RL / MARL | RLC (RL-specific), AAMAS (Multi-agent systems) |
 | 🔷 Specialized / Applied | L4DC (ML + Control), WACV (Applied CV)|
-| 🔸 Sec AI/ML/Robo | AAAI, IJCAI, IROS, ICMLA — Highly respected second-tier or massive-scale venues |
+| 🔸 Sec AI/ML/Robo | AAAI, IJCAI, IROS, ICMLA — Second-tier venues |
 
 ---
