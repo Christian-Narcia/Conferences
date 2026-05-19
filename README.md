@@ -26,7 +26,7 @@
 | [**EMNLP 2026**](https://2026.emnlp.org) | ⭐ Top NLP | May 15, 2026 | **May 22, 2026** | Aug 2026 | Oct 24-29 · Budapest, Hungary | 🔴 **Open now** |
 | [**CoRL 2026**](https://www.corl.org) | ⭐ Top Robotics | May 26, 2026 | **May 29, 2026** | Aug 2026 | Nov 9–12 · Austin, USA | 🔴 **Open now** |
 | [**ICMLA 2026**](https://www.icmla-conference.org/icmla26/keydates.html) | 🔸 Sec ML | — | **May 31, 2026** | Jun 30, 2026 | Oct 5–7 · Rochester, Michigan, USA | 🔴 **Open now** |
-| [WACV 2027](https://wacv2027.thecvf.com) | 🔷 Specialized / Applied | ~Jul 5, 2026 | **~Jul 12, 2026** | ~Oct 2026 | Jan 5-9 · Disney Springs, Buena Vista, FL| 🕐 Pending |
+| [WACV 2027](https://wacv.thecvf.com/Conferences/2027/index.html) | 🔷 Specialized / Applied | ~Jul 5, 2026 | **~Jul 12, 2026** | ~Oct 2026 | Jan 5-9 · Disney Springs, Buena Vista, FL| 🕐 Pending |
 | [AAAI 2027](https://aaai.org/conference/aaai/) | 🔸 Sec AI | ~Jul 25, 2026 | **~Aug 1, 2026** | ~Nov 2026 | Feb 16–23 · Montréal, Canada | 🕐 Pending |
 | [ICRA 2027](https://2027.ieee-icra.org) | ⭐ Top Robotics | — | **~Sep 15, 2026** | ~Jan 2027 | May 24–28 · Seoul, South Korea | 🕐 Pending |
 | [ICLR 2027](https://iclr.cc/Conferences/2027) | ⭐ Top ML | ~Sep 18, 2026 | **~Sep 24, 2026** | ~Jan 2027 | TBA | 🕐 Pending |
