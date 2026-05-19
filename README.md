@@ -126,7 +126,8 @@ Last updated: <strong>May 19, 2026</strong>
       <td class="col-status">🕐 Pending</td>
     </tr>
     <tr class="conf-row status-pending">
-      <td class="col-venue"><a href="https://iclr.cc/Conferences/2027">ICLR 2027</a></td>
+        <!-- <a href="https://iclr.cc/Conferences/2027"> -->
+      <td class="col-venue">ICLR 2027</a></td>
       <td class="col-tier tier-top">⭐ Top ML</td>
       <td class="col-abstract">~Sep 18, 2026</td>
       <td class="col-paper"><strong>~Sep 24, 2026</strong></td>
@@ -135,7 +136,8 @@ Last updated: <strong>May 19, 2026</strong>
       <td class="col-status">🕐 Pending</td>
     </tr>
     <tr class="conf-row status-pending">
-      <td class="col-venue"><a href="https://aistats.org/aistats2027/">AISTATS 2027</a></td>
+        <!-- <a href="https://aistats.org/aistats2027/"> -->
+      <td class="col-venue">AISTATS 2027</a></td>
       <td class="col-tier tier-mid">🔸 Mid ML/Stats</td>
       <td class="col-abstract">~Sep 25, 2026</td>
       <td class="col-paper"><strong>~Oct 1, 2026</strong></td>
@@ -144,7 +146,8 @@ Last updated: <strong>May 19, 2026</strong>
       <td class="col-status">🕐 Pending</td>
     </tr>
     <tr class="conf-row status-pending">
-      <td class="col-venue"><a href="https://cyprusconferences.org/aamas2027/">AAMAS 2027</a></td>
+        <!-- <a href="https://cyprusconferences.org/aamas2027/"> -->
+      <td class="col-venue">AAMAS 2027</a></td>
       <td class="col-tier tier-specialized">🔷 Top MARL</td>
       <td class="col-abstract">~Oct 1, 2026</td>
       <td class="col-paper"><strong>~Oct 8, 2026</strong></td>
@@ -153,7 +156,8 @@ Last updated: <strong>May 19, 2026</strong>
       <td class="col-status">🕐 Pending</td>
     </tr>
     <tr class="conf-row status-pending">
-      <td class="col-venue"><a href="https://cvpr.thecvf.com/Conferences/2027">CVPR 2027</a></td>
+    <!-- <a href="https://cvpr.thecvf.com/Conferences/2027">  -->
+      <td class="col-venue">CVPR 2027</a></td>
       <td class="col-tier tier-top">⭐ Top CV</td>
       <td class="col-abstract">~Nov 7, 2026</td>
       <td class="col-paper"><strong>~Nov 13, 2026</strong></td>
@@ -162,7 +166,8 @@ Last updated: <strong>May 19, 2026</strong>
       <td class="col-status">🕐 Pending</td>
     </tr>
     <tr class="conf-row status-pending">
-      <td class="col-venue"><a href="https://2027.ijcai.org">IJCAI 2027</a></td>
+    <!-- <a href="https://2027.ijcai.org"> -->
+      <td class="col-venue">IJCAI 2027</a></td>
       <td class="col-tier tier-secondary">🔸 Sec AI</td>
       <td class="col-abstract">~Jan 12, 2027</td>
       <td class="col-paper"><strong>~Jan 19, 2027</strong></td>
@@ -171,7 +176,8 @@ Last updated: <strong>May 19, 2026</strong>
       <td class="col-status">🕐 Pending</td>
     </tr>
     <tr class="conf-row status-pending">
-      <td class="col-venue"><a href="https://icml.cc/Conferences/2027">ICML 2027</a></td>
+    <!-- <a href="https://icml.cc/Conferences/2027"> -->
+      <td class="col-venue">ICML 2027</a></td>
       <td class="col-tier tier-top">⭐ Top ML</td>
       <td class="col-abstract">~Jan 23, 2027</td>
       <td class="col-paper"><strong>~Jan 28, 2027</strong></td>
@@ -180,7 +186,8 @@ Last updated: <strong>May 19, 2026</strong>
       <td class="col-status">🕐 Pending</td>
     </tr>
     <tr class="conf-row status-pending">
-      <td class="col-venue"><a href="https://roboticsconference.org">RSS 2027</a></td>
+    <!-- <a href="https://roboticsconference.org"> -->
+      <td class="col-venue">RSS 2027</a></td>
       <td class="col-tier tier-top">⭐ Top Robotics</td>
       <td class="col-abstract">~Jan 23, 2027</td>
       <td class="col-paper"><strong>~Jan 30, 2027</strong></td>
@@ -189,7 +196,8 @@ Last updated: <strong>May 19, 2026</strong>
       <td class="col-status">🕐 Pending</td>
     </tr>
     <tr class="conf-row status-pending">
-      <td class="col-venue"><a href="https://2027.aclweb.org">ACL 2027</a></td>
+    <!-- <a href="https://2027.aclweb.org"> -->
+      <td class="col-venue">ACL 2027</a></td>
       <td class="col-tier tier-top">⭐ Top NLP</td>
       <td class="col-abstract">~Jan 15, 2027</td>
       <td class="col-paper"><strong>~Feb 1, 2027</strong></td>
@@ -198,7 +206,8 @@ Last updated: <strong>May 19, 2026</strong>
       <td class="col-status">🕐 Pending</td>
     </tr>
     <tr class="conf-row status-pending">
-      <td class="col-venue"><a href="https://l4dc.org">L4DC 2027</a></td>
+    <!-- <a href="https://l4dc.org"> -->
+      <td class="col-venue">L4DC 2027</a></td>
       <td class="col-tier tier-specialized">🔷 ML/Control</td>
       <td class="col-abstract">—</td>
       <td class="col-paper"><strong>~Feb 5, 2027</strong></td>
@@ -207,7 +216,8 @@ Last updated: <strong>May 19, 2026</strong>
       <td class="col-status">🕐 Pending</td>
     </tr>
     <tr class="conf-row status-pending">
-      <td class="col-venue"><a href="https://2027.ieee-iros.org">IROS 2027</a></td>
+    <!-- <a href="https://2027.ieee-iros.org"> -->
+      <td class="col-venue">IROS 2027</a></td>
       <td class="col-tier tier-secondary">🔸 Sec Robotics</td>
       <td class="col-abstract">—</td>
       <td class="col-paper"><strong>~Mar 2, 2027</strong></td>
@@ -216,7 +226,8 @@ Last updated: <strong>May 19, 2026</strong>
       <td class="col-status">🕐 Pending</td>
     </tr>
     <tr class="conf-row status-pending">
-      <td class="col-venue"><a href="https://rl-conference.cc">RLC 2027</a></td>
+    <!-- <a href="https://rl-conference.cc"> -->
+      <td class="col-venue">RLC 2027</a></td>
       <td class="col-tier tier-specialized">🔷 Top RL</td>
       <td class="col-abstract">~Mar 1, 2027</td>
       <td class="col-paper"><strong>~Mar 5, 2027</strong></td>
@@ -225,7 +236,8 @@ Last updated: <strong>May 19, 2026</strong>
       <td class="col-status">🕐 Pending</td>
     </tr>
     <tr class="conf-row status-pending">
-      <td class="col-venue"><a href="https://eccv.ecva.net/Conferences/2027">ECCV 2027</a></td>
+    <!-- <a href="https://eccv.ecva.net/Conferences/2027"> -->
+      <td class="col-venue">ECCV 2027</a></td>
       <td class="col-tier tier-top">⭐ Top CV</td>
       <td class="col-abstract">~Feb 26, 2027</td>
       <td class="col-paper"><strong>~Mar 5, 2027</strong></td>
@@ -234,7 +246,8 @@ Last updated: <strong>May 19, 2026</strong>
       <td class="col-status">🕐 Pending</td>
     </tr>
     <tr class="conf-row status-pending">
-      <td class="col-venue"><a href="https://neurips.cc/Conferences/2027">NeurIPS 2027</a></td>
+    <!-- <a href="https://neurips.cc/Conferences/2027"> -->
+      <td class="col-venue">NeurIPS 2027</a></td>
       <td class="col-tier tier-top">⭐ Top ML</td>
       <td class="col-abstract">~May 4, 2027</td>
       <td class="col-paper"><strong>~May 6, 2027</strong></td>
