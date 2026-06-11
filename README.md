@@ -9,7 +9,7 @@ All deadlines <strong>MIGHT NOT</strong> be AoE (Anywhere on Earth, UTC−12), d
 </blockquote>
 
 <blockquote class="readme-note">
-Last updated: <strong>May 19, 2026</strong>
+Last updated: <strong>Jun 11, 2026</strong>
 </blockquote>
 
 <hr class="readme-divider" />
@@ -29,25 +29,11 @@ Last updated: <strong>May 19, 2026</strong>
   </thead>
   <tbody>
     <tr class="conf-row status-open">
-      <td class="col-conference"><a href="https://2026.emnlp.org"><strong>EMNLP 2026</strong></a></td>
-      <td class="col-deadline"><strong>Aug 2 2026</strong></td>
-      <td class="col-notification">Aug 20, 2026</td>
-      <td class="col-dates">Oct 24-29 2026</td>
-      <td class="col-location">Budapest, Hungary</td>
-    </tr>
-    <tr class="conf-row status-open">
-      <td class="col-conference"><a href="https://www.corl.org"><strong>CoRL 2026</strong></a></td>
-      <td class="col-deadline"><strong>May 28, 2026</strong></td>
-      <td class="col-notification">Sep 4, 2026</td>
-      <td class="col-dates">Nov 9–12, 2026</td>
-      <td class="col-location">Austin, TX, USA</td>
-    </tr>
-    <tr class="conf-row status-open">
-      <td class="col-conference"><a href="https://www.icmla-conference.org/icmla26/keydates.html"><strong>ICMLA 2026</strong></a></td>
-      <td class="col-deadline"><strong>May 31, 2026</strong></td>
-      <td class="col-notification">Jun 30, 2026</td>
-      <td class="col-dates">Oct 5–7, 2026</td>
-      <td class="col-location">Rochester, Michigan, USA</td>
+      <td class="col-conference"><a href="https://wacv.thecvf.com/Conferences/2027/index.html"><strong>WACV 2027</strong></a></td>
+      <td class="col-deadline"><strong>Jun 26, 2026</strong></td>
+      <td class="col-notification">Oct 2026</td>
+      <td class="col-dates">Jan 5–9, 2027</td>
+      <td class="col-location">Disney Springs, Buena Vista, FL</td>
     </tr>
   </tbody>
 </table>
@@ -71,48 +57,48 @@ Last updated: <strong>May 19, 2026</strong>
     </tr>
   </thead>
   <tbody>
-    <tr class="conf-row status-open">
-      <td class="col-venue"><a href="https://2026.emnlp.org"><strong>EMNLP 2026</strong></a></td>
-      <td class="col-tier tier-top">⭐ Top NLP</td>
-      <td class="col-abstract">May 15, 2026</td>
-      <td class="col-paper"><strong>May 22, 2026</strong></td>
-      <td class="col-notification">Aug 2026</td>
-      <td class="col-conference">Oct 24-29 · Budapest, Hungary</td>
-      <td class="col-status">🔴 <strong>Open now</strong></td>
+    <tr class="conf-row status-closed">
+      <td class="col-venue"><del><a href="https://2026.emnlp.org"><strong>EMNLP 2026</strong></a></del></td>
+      <td class="col-tier tier-top"><del>⭐ Top NLP</del></td>
+      <td class="col-abstract"><del>May 15, 2026</del></td>
+      <td class="col-paper"><del><strong>May 22, 2026</strong></del></td>
+      <td class="col-notification"><del>Aug 2026</del></td>
+      <td class="col-conference"><del>Oct 24-29 · Budapest, Hungary</del></td>
+      <td class="col-status">⬜ <strong>Closed</strong></td>
+    </tr>
+    <tr class="conf-row status-closed">
+      <td class="col-venue"><del><a href="https://www.corl.org"><strong>CoRL 2026</strong></a></del></td>
+      <td class="col-tier tier-top"><del>⭐ Top Robotics</del></td>
+      <td class="col-abstract"><del>May 26, 2026</del></td>
+      <td class="col-paper"><del><strong>May 29, 2026</strong></del></td>
+      <td class="col-notification"><del>Aug 2026</del></td>
+      <td class="col-conference"><del>Nov 9–12 · Austin, USA</del></td>
+      <td class="col-status">⬜ <strong>Closed</strong></td>
+    </tr>
+    <tr class="conf-row status-closed">
+      <td class="col-venue"><del><a href="https://www.icmla-conference.org/icmla26/keydates.html"><strong>ICMLA 2026</strong></a></del></td>
+      <td class="col-tier tier-secondary"><del>🔸 Sec ML</del></td>
+      <td class="col-abstract"><del>—</del></td>
+      <td class="col-paper"><del><strong>May 31, 2026</strong></del></td>
+      <td class="col-notification"><del>Jun 30, 2026</del></td>
+      <td class="col-conference"><del>Oct 5–7 · Rochester, Michigan, USA</del></td>
+      <td class="col-status">⬜ <strong>Closed</strong></td>
     </tr>
     <tr class="conf-row status-open">
-      <td class="col-venue"><a href="https://www.corl.org"><strong>CoRL 2026</strong></a></td>
-      <td class="col-tier tier-top">⭐ Top Robotics</td>
-      <td class="col-abstract">May 26, 2026</td>
-      <td class="col-paper"><strong>May 29, 2026</strong></td>
-      <td class="col-notification">Aug 2026</td>
-      <td class="col-conference">Nov 9–12 · Austin, USA</td>
-      <td class="col-status">🔴 <strong>Open now</strong></td>
-    </tr>
-    <tr class="conf-row status-open">
-      <td class="col-venue"><a href="https://www.icmla-conference.org/icmla26/keydates.html"><strong>ICMLA 2026</strong></a></td>
-      <td class="col-tier tier-secondary">🔸 Sec ML</td>
-      <td class="col-abstract">—</td>
-      <td class="col-paper"><strong>May 31, 2026</strong></td>
-      <td class="col-notification">Jun 30, 2026</td>
-      <td class="col-conference">Oct 5–7 · Rochester, Michigan, USA</td>
-      <td class="col-status">🔴 <strong>Open now</strong></td>
-    </tr>
-    <tr class="conf-row status-pending">
       <td class="col-venue"><a href="https://wacv.thecvf.com/Conferences/2027/index.html">WACV 2027</a></td>
       <td class="col-tier tier-specialized">🔷 Specialized / Applied</td>
-      <td class="col-abstract">~Jul 5, 2026</td>
-      <td class="col-paper"><strong>~Jul 12, 2026</strong></td>
-      <td class="col-notification">~Oct 2026</td>
+      <td class="col-abstract">Jun 19, 2026</td>
+      <td class="col-paper"><strong>Jun 26, 2026</strong></td>
+      <td class="col-notification">Oct 2026</td>
       <td class="col-conference">Jan 5-9 · Disney Springs, Buena Vista, FL</td>
-      <td class="col-status">🕐 Pending</td>
+      <td class="col-status">🔴 <strong>Open now</strong></td>
     </tr>
     <tr class="conf-row status-pending">
       <td class="col-venue"><a href="https://aaai.org/conference/aaai/">AAAI 2027</a></td>
       <td class="col-tier tier-secondary">🔸 Sec AI</td>
-      <td class="col-abstract">~Jul 25, 2026</td>
-      <td class="col-paper"><strong>~Aug 1, 2026</strong></td>
-      <td class="col-notification">~Nov 2026</td>
+      <td class="col-abstract">Jul 21, 2026</td>
+      <td class="col-paper"><strong>Jul 28, 2026</strong></td>
+      <td class="col-notification">Sep 2026</td>
       <td class="col-conference">Feb 16–23 · Montréal, Canada</td>
       <td class="col-status">🕐 Pending</td>
     </tr>
