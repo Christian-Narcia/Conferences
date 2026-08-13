@@ -131,7 +131,7 @@ Last updated: <strong>Aug 13, 2026</strong>
       <td class="col-abstract">Sep 18, 2026</td>
       <td class="col-paper"><strong>Sep 25, 2026</strong></td>
       <td class="col-notification">Dec 16, 2026</td>
-      <td class="col-conference">Apr 26–28, 2027 · TBA</td>
+      <td class="col-conference">Apr 26–28, 2027 · San Francisco, CA, USA</td>
       <td class="col-status">🔴 <strong>Open now</strong></td>
     </tr>
     <!-- <tr class="conf-row status-pending">
